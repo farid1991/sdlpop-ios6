@@ -85,8 +85,8 @@ be found.
 Clone this repository, make the build script executable, and run it:
 
 ```sh
-git clone https://github.com/<your-account>/SDLPoP-iOS6-Theos.git
-cd SDLPoP-iOS6-Theos
+git clone https://github.com/farid1991/sdlpop-ios6.git
+cd sdlpop-ios6
 chmod +x scripts/build_theos_ios6.sh
 
 # Optional: set these if your installation is not in a detected location.
