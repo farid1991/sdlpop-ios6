@@ -1,0 +1,13 @@
+--- a/main.c
++++ b/main.c
+@@ -1,6 +1,11 @@
+ /*
+ SDLPoP, a port/conversion of the DOS game Prince of Persia.
+ */
++// Note: scripts/build_theos_ios6.sh applies this entry rename dynamically
++// across main.c/seg000.c so upstream commit line shifts never break patching:
++// #ifdef IOS6_LAUNCHER
++// int sdlpop_upstream_main(int argc, char *argv[])
++// #else
++// int main(int argc, char *argv[])
++// #endif

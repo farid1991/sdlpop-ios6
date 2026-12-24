@@ -1,0 +1,9 @@
+Package: com.nagyd.sdlpop.ios6
+Name: SDLPoP
+Depends: firmware (>= 6.0)
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: An open-source port of Prince of Persia, based on the disassembly of the DOS version, extended with new features. <NagyD/SDLPoP> Ported to 32-bit iOS 6.
+Maintainer: Farid Irwan
+Author: Dávid Nagy <NagyD>
+Section: Games

@@ -1,0 +1,27 @@
+# Theos build products
+.theos/
+packages/
+.stage/
+obj/
+*.deb
+*.dylib
+*.a
+*.o
+*.d
+*.plist~
+
+# Generated upstream source/assets and dependency trees
+upstream_sdlpop/
+sdlpop_src/
+sdlpop_assets/
+deps/
+sdlpop_sources.mk
+
+# Local build logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
